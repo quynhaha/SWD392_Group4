@@ -436,8 +436,6 @@ export default function AdminDashboard({ onLogout, user, token }: AdminDashboard
         title: '',
         description: '',
         labId: 0,
-        startTime: '',
-        endTime: '',
       });
       fetchEvents(); // Refresh events list
     } catch (error: any) {

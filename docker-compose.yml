@@ -46,11 +46,11 @@
       - appnet
 
   db:
-    image: postgres:16-alpine
+    image: postgres:16
     environment:
-      - POSTGRES_DB=lab_booking
-      - POSTGRES_USER=lab_user
-      - POSTGRES_PASSWORD=lab_pass
+      POSTGRES_DB: lab_booking
+      POSTGRES_USER: lab_user
+      POSTGRES_PASSWORD: lab_pass
     volumes:
       - db-data:/var/lib/postgresql/data
     ports:
